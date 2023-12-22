@@ -10,12 +10,12 @@ Welcome to my Task Manager App. The task manager app is a comprehensive tool des
 
 # Server Structure Overview
 
-My Task Manager App's backend, built with the MERN stack, features a robust and well-organized server setup:
+My Task Manager App's backend, built with the MERN stack, features a well-organized server setup:
 
 - Initialization & Middleware: Utilizes Express.js with essential middleware for CORS and JSON handling, ensuring smooth API communication.
-- Database Connection: Implements a Mongoose connection to MongoDB for reliable data management.
-- Data Schemas: Defines structured data storage with User and Task schemas.
-- API Routes: Offers CRUD operations for tasks.
+- Database Connection: Implements a Mongoose connection to MongoDB for reliable data management. Mongoose is used for defining schemas for the data, which allows for structured and efficient data storage and retrieval. This is crucial for managing tasks.
+- Data Schemas: Defines structured data storage with Task schemas using Mongoose. The Task schema, for instance, includes fields like title, description, due date and status, ensuring that each task is stored with all its necessary information.
+- API Routes: Offers CRUD (Create, Read, Update, Delete) operations for tasks, leveraging Mongoose for database interactions. This includes endpoints for creating new tasks, fetching tasks for a specific user, updating task details, and deleting tasks.
 - Server Activation: Configured to listen on a specific port, completing the backend architecture.
 
 # Access the App
@@ -61,9 +61,6 @@ For demonstration purposes, there is an auto-login feature that uses preset cred
 
 User information is securely handled using Firebase's authentication services.
 
-### Data Privacy
-
-Personal information and task details are not shared externally and are only used for app functionality.
 
 # Navigation
 
